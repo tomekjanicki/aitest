@@ -1,0 +1,2411 @@
+{
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2026-08-25T10:38:01.0624687Z",
+  "analysisEndTime": "2026-08-25T10:38:03.1029022Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 1,
+      "issues": 17,
+      "incidents": 92,
+      "effort": 92
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 81,
+        "Optional": 5,
+        "Potential": 6,
+        "Information": 0
+      },
+      "category": {
+        "NuGet": 13,
+        "Project": 2,
+        "Feature": 7,
+        "Api": 66,
+        "Binding": 4
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "PocWebApplication\\PocWebApplication.csproj",
+      "startingProject": true,
+      "issues": 16,
+      "storyPoints": 92,
+      "properties": {
+        "appName": "PocWebApplication",
+        "projectKind": "Wap",
+        "frameworks": [
+          "net48"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": false,
+        "numberOfFiles": 45,
+        "numberOfCodeFiles": 12,
+        "linesTotal": 34334,
+        "linesOfCode": 248,
+        "totalApiScanned": 83,
+        "minLinesOfCodeToChange": 66,
+        "maxLinesOfCodeToChange": 66
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "b012ab53-2bb7-44c6-b615-d596e7648c08",
+          "ruleId": "NuGet.0002",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Antlr, 3.5.0.2\n\nRekomendacja:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6",
+              "protected": "Antlr, 3.5.0.2\n\nRekomendacja:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "Antlr, 3.5.0.2\n\nRekomendacja:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6",
+            "protectedSnippet": "Antlr, 3.5.0.2\n\nRekomendacja:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6",
+            "label": "Antlr 3.5.0.2",
+            "properties": {
+              "PackageId": "Antlr",
+              "PackageVersion": "3.5.0.2",
+              "PackageNewVersion": null,
+              "PackageReplacements": "Replace with new package Antlr4=4.6.6"
+            }
+          }
+        },
+        {
+          "incidentId": "4edb9d49-4fb3-4cf3-9fd4-54e35576b310",
+          "ruleId": "NuGet.0003",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Mvc, 5.2.7\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+              "protected": "Microsoft.AspNet.Mvc, 5.2.7\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "Microsoft.AspNet.Mvc, 5.2.7\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+            "protectedSnippet": "Microsoft.AspNet.Mvc, 5.2.7\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+            "label": "Microsoft.AspNet.Mvc 5.2.7",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Mvc",
+              "PackageVersion": "5.2.7",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "d1e2e57f-1896-45b2-8010-de1a6958a6f2",
+          "ruleId": "NuGet.0003",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Razor, 3.2.7\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+              "protected": "Microsoft.AspNet.Razor, 3.2.7\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "Microsoft.AspNet.Razor, 3.2.7\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+            "protectedSnippet": "Microsoft.AspNet.Razor, 3.2.7\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+            "label": "Microsoft.AspNet.Razor 3.2.7",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Razor",
+              "PackageVersion": "3.2.7",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "15661270-4e8d-451f-888e-fad1ebb73b8d",
+          "ruleId": "NuGet.0001",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRekomendacja:\n\nNie znaleziono obs\u0142ugiwanej wersji",
+              "protected": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRekomendacja:\n\nNie znaleziono obs\u0142ugiwanej wersji"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRekomendacja:\n\nNie znaleziono obs\u0142ugiwanej wersji",
+            "protectedSnippet": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRekomendacja:\n\nNie znaleziono obs\u0142ugiwanej wersji",
+            "label": "Microsoft.AspNet.Web.Optimization 1.1.3",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Web.Optimization",
+              "PackageVersion": "1.1.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "7ec10fd2-82d6-45d0-bea0-6f685997d0ff",
+          "ruleId": "NuGet.0003",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.WebPages, 3.2.7\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+              "protected": "Microsoft.AspNet.WebPages, 3.2.7\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "Microsoft.AspNet.WebPages, 3.2.7\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+            "protectedSnippet": "Microsoft.AspNet.WebPages, 3.2.7\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+            "label": "Microsoft.AspNet.WebPages 3.2.7",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.WebPages",
+              "PackageVersion": "3.2.7",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "e393f114-e585-4697-aa43-e9dea9d65805",
+          "ruleId": "NuGet.0003",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 2.0.0\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+              "protected": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 2.0.0\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 2.0.0\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+            "protectedSnippet": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 2.0.0\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+            "label": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform 2.0.0",
+            "properties": {
+              "PackageId": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform",
+              "PackageVersion": "2.0.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "6620147b-139b-41db-b3a8-1086de4c97e1",
+          "ruleId": "NuGet.0003",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Web.Infrastructure, 1.0.0.0\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+              "protected": "Microsoft.Web.Infrastructure, 1.0.0.0\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "Microsoft.Web.Infrastructure, 1.0.0.0\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+            "protectedSnippet": "Microsoft.Web.Infrastructure, 1.0.0.0\n\nRekomendacja:\n\nFunkcjonalno\u015B\u0107 pakietu do\u0142\u0105czona do nowego odwo\u0142ania platformy",
+            "label": "Microsoft.Web.Infrastructure 1.0.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Web.Infrastructure",
+              "PackageVersion": "1.0.0.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "74eb3217-8fae-4e3b-a4d7-f55afedd985a",
+          "ruleId": "NuGet.0002",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Newtonsoft.Json, 11.0.1\n\nRekomendacja:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+              "protected": "Newtonsoft.Json, 11.0.1\n\nRekomendacja:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "Newtonsoft.Json, 11.0.1\n\nRekomendacja:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+            "protectedSnippet": "Newtonsoft.Json, 11.0.1\n\nRekomendacja:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+            "label": "Newtonsoft.Json 11.0.1",
+            "properties": {
+              "PackageId": "Newtonsoft.Json",
+              "PackageVersion": "11.0.1",
+              "PackageNewVersion": "13.0.4",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "c15a6fa1-131f-49e4-bc5f-008a88e7f35d",
+          "ruleId": "NuGet.0004",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "jQuery, 3.3.1\n\nRekomendacja:\n\njQuery, 3.7.1",
+              "protected": "jQuery, 3.3.1\n\nRekomendacja:\n\njQuery, 3.7.1"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "jQuery, 3.3.1\n\nRekomendacja:\n\njQuery, 3.7.1",
+            "protectedSnippet": "jQuery, 3.3.1\n\nRekomendacja:\n\njQuery, 3.7.1",
+            "label": "jQuery 3.3.1",
+            "properties": {
+              "PackageId": "jQuery",
+              "PackageVersion": "3.3.1",
+              "PackageNewVersion": "3.7.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "f4b1cb71-1b47-437c-b5b9-f3fc1ae28a48",
+          "ruleId": "NuGet.0004",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "jQuery.Validation, 1.17.0\n\nRekomendacja:\n\njQuery.Validation, 1.21.0",
+              "protected": "jQuery.Validation, 1.17.0\n\nRekomendacja:\n\njQuery.Validation, 1.21.0"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "jQuery.Validation, 1.17.0\n\nRekomendacja:\n\njQuery.Validation, 1.21.0",
+            "protectedSnippet": "jQuery.Validation, 1.17.0\n\nRekomendacja:\n\njQuery.Validation, 1.21.0",
+            "label": "jQuery.Validation 1.17.0",
+            "properties": {
+              "PackageId": "jQuery.Validation",
+              "PackageVersion": "1.17.0",
+              "PackageNewVersion": "1.21.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "ef2b2f28-6eca-4066-93fd-3636560c4cba",
+          "ruleId": "NuGet.0005",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRekomendacja:\n\nNale\u017Cy zamieni\u0107.\nRemove Microsoft.AspNet.Web.Optimization, and replace with new package LigerShark.WebOptimizer.Core, 3.0.477",
+              "protected": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRekomendacja:\n\nNale\u017Cy zamieni\u0107.\nRemove Microsoft.AspNet.Web.Optimization, and replace with new package LigerShark.WebOptimizer.Core, 3.0.477"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRekomendacja:\n\nNale\u017Cy zamieni\u0107.\nRemove Microsoft.AspNet.Web.Optimization, and replace with new package LigerShark.WebOptimizer.Core, 3.0.477",
+            "protectedSnippet": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRekomendacja:\n\nNale\u017Cy zamieni\u0107.\nRemove Microsoft.AspNet.Web.Optimization, and replace with new package LigerShark.WebOptimizer.Core, 3.0.477",
+            "label": "Microsoft.AspNet.Web.Optimization 1.1.3",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Web.Optimization",
+              "PackageVersion": "1.1.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "f3c916c2-00c2-4d50-bcf5-6135797305ed",
+          "ruleId": "NuGet.0005",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.jQuery.Unobtrusive.Validation, 3.2.11\n\nRekomendacja:\n\nThis package has been deprecated as part of the .NET Package Deprecation effort. You can learn more about it from https://github.com/dotnet/announcements/issues/217\nRemove Microsoft.jQuery.Unobtrusive.Validation, and replace with new package Microsoft.jQuery.Unobtrusive.Validation, 4.0.0",
+              "protected": "Microsoft.jQuery.Unobtrusive.Validation, 3.2.11\n\nRekomendacja:\n\nThis package has been deprecated as part of the .NET Package Deprecation effort. You can learn more about it from https://github.com/dotnet/announcements/issues/217\nRemove Microsoft.jQuery.Unobtrusive.Validation, and replace with new package Microsoft.jQuery.Unobtrusive.Validation, 4.0.0"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "Microsoft.jQuery.Unobtrusive.Validation, 3.2.11\n\nRekomendacja:\n\nThis package has been deprecated as part of the .NET Package Deprecation effort. You can learn more about it from https://github.com/dotnet/announcements/issues/217\nRemove Microsoft.jQuery.Unobtrusive.Validation, and replace with new package Microsoft.jQuery.Unobtrusive.Validation, 4.0.0",
+            "protectedSnippet": "Microsoft.jQuery.Unobtrusive.Validation, 3.2.11\n\nRekomendacja:\n\nThis package has been deprecated as part of the .NET Package Deprecation effort. You can learn more about it from https://github.com/dotnet/announcements/issues/217\nRemove Microsoft.jQuery.Unobtrusive.Validation, and replace with new package Microsoft.jQuery.Unobtrusive.Validation, 4.0.0",
+            "label": "Microsoft.jQuery.Unobtrusive.Validation 3.2.11",
+            "properties": {
+              "PackageId": "Microsoft.jQuery.Unobtrusive.Validation",
+              "PackageVersion": "3.2.11",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "8719e1ac-c3bd-41d6-9280-a7f84c7913a3",
+          "ruleId": "NuGet.0004",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Newtonsoft.Json, 11.0.1\n\nRekomendacja:\n\nNewtonsoft.Json, 13.0.4",
+              "protected": "Newtonsoft.Json, 11.0.1\n\nRekomendacja:\n\nNewtonsoft.Json, 13.0.4"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "Newtonsoft.Json, 11.0.1\n\nRekomendacja:\n\nNewtonsoft.Json, 13.0.4",
+            "protectedSnippet": "Newtonsoft.Json, 11.0.1\n\nRekomendacja:\n\nNewtonsoft.Json, 13.0.4",
+            "label": "Newtonsoft.Json 11.0.1",
+            "properties": {
+              "PackageId": "Newtonsoft.Json",
+              "PackageVersion": "11.0.1",
+              "PackageNewVersion": "13.0.4",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "c22738b7-82a2-40df-9fd4-c8d06cbb8cac",
+          "ruleId": "Project.0001",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj"
+          }
+        },
+        {
+          "incidentId": "a60d02df-6ac1-44db-b75d-a56cf27c6bad",
+          "ruleId": "Project.0002",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Bie\u017C\u0105ca struktura docelowa: .NETFramework,Version=v4.8\nZalecana struktura docelowa: net10.0",
+              "protected": "Bie\u017C\u0105ca struktura docelowa: .NETFramework,Version=v4.8\nZalecana struktura docelowa: net10.0"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\PocWebApplication.csproj",
+            "snippet": "Bie\u017C\u0105ca struktura docelowa: .NETFramework,Version=v4.8\nZalecana struktura docelowa: net10.0",
+            "protectedSnippet": "Bie\u017C\u0105ca struktura docelowa: .NETFramework,Version=v4.8\nZalecana struktura docelowa: net10.0",
+            "properties": {
+              "CurrentTargetFramework": ".NETFramework,Version=v4.8",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "6f3ef72a-e113-44a7-af76-ce902ee24904",
+          "ruleId": "Feature.0001",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "PocWebApplication\\Views\\Shared\\_Layout.cshtml"
+          }
+        },
+        {
+          "incidentId": "a361d01b-b782-4755-ba2c-c54b17906002",
+          "ruleId": "Feature.0001",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs"
+          }
+        },
+        {
+          "incidentId": "1ba92d13-b56d-4c35-aaed-9e5ebcd09b52",
+          "ruleId": "Feature.1000",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs"
+          }
+        },
+        {
+          "incidentId": "62bd643d-2e42-4f7f-995c-f98444594101",
+          "ruleId": "Feature.0003",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs"
+          }
+        },
+        {
+          "incidentId": "5cbe65cf-d352-4da7-b003-decaf5f70712",
+          "ruleId": "Feature.0003",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\FilterConfig.cs"
+          }
+        },
+        {
+          "incidentId": "b65497e8-b5d5-48cc-9c73-faa2deedabab",
+          "ruleId": "Feature.0002",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs"
+          }
+        },
+        {
+          "incidentId": "fe2f2718-3cc7-4cc0-a844-12b51910651d",
+          "ruleId": "Feature.0002",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\RouteConfig.cs"
+          }
+        },
+        {
+          "incidentId": "b254d136-adc8-489f-a13a-75cf5561c46c",
+          "ruleId": "Api.0001",
+          "description": "Metoda System.Web.Mvc.ActionResult nie jest ju\u017C obs\u0142ugiwana. Zamiast tego u\u017Cyj metody Microsoft.AspNetCore.Mvc.ActionResult.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public ActionResult Contact()",
+              "protected": "T:System.Web.Mvc.ActionResult"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Controllers\\HomeController.cs",
+            "snippet": "public ActionResult Contact()",
+            "protectedSnippet": "T:System.Web.Mvc.ActionResult",
+            "label": "T:System.Web.Mvc.ActionResult",
+            "properties": {
+              "CharCount": "519"
+            },
+            "line": 17,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "4a10604c-dba0-4eb3-8ae5-348307156df4",
+          "ruleId": "Api.0001",
+          "description": "Metoda System.Web.Mvc.ViewResult nie jest ju\u017C obs\u0142ugiwana. Zamiast tego u\u017Cyj metody Microsoft.AspNetCore.Mvc.ViewResult.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View();",
+              "protected": "T:System.Web.Mvc.ViewResult"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Controllers\\HomeController.cs",
+            "snippet": "return View();",
+            "protectedSnippet": "T:System.Web.Mvc.ViewResult",
+            "label": "T:System.Web.Mvc.ViewResult",
+            "properties": {
+              "CharCount": "519"
+            },
+            "line": 20,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "0a600d9d-a166-4380-95e3-3a2fc1ae85d0",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View();",
+              "protected": "M:System.Web.Mvc.Controller.View"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Controllers\\HomeController.cs",
+            "snippet": "return View();",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.View",
+            "label": "M:System.Web.Mvc.Controller.View",
+            "properties": {
+              "CharCount": "519"
+            },
+            "line": 20,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "7a950bc0-66d9-44d2-98b8-7a82ffedfc09",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewBag.Message = \u0022Your contact page.\u0022;",
+              "protected": "P:System.Web.Mvc.ControllerBase.ViewBag"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Controllers\\HomeController.cs",
+            "snippet": "ViewBag.Message = \u0022Your contact page.\u0022;",
+            "protectedSnippet": "P:System.Web.Mvc.ControllerBase.ViewBag",
+            "label": "P:System.Web.Mvc.ControllerBase.ViewBag",
+            "properties": {
+              "CharCount": "519"
+            },
+            "line": 19,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "13d59227-aef0-49e0-9d46-5a366aaf264c",
+          "ruleId": "Api.0001",
+          "description": "Metoda System.Web.Mvc.ActionResult nie jest ju\u017C obs\u0142ugiwana. Zamiast tego u\u017Cyj metody Microsoft.AspNetCore.Mvc.ActionResult.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public ActionResult About()",
+              "protected": "T:System.Web.Mvc.ActionResult"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Controllers\\HomeController.cs",
+            "snippet": "public ActionResult About()",
+            "protectedSnippet": "T:System.Web.Mvc.ActionResult",
+            "label": "T:System.Web.Mvc.ActionResult",
+            "properties": {
+              "CharCount": "519"
+            },
+            "line": 11,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "244b99d9-228e-4d87-9be3-02f2da9312f6",
+          "ruleId": "Api.0001",
+          "description": "Metoda System.Web.Mvc.ViewResult nie jest ju\u017C obs\u0142ugiwana. Zamiast tego u\u017Cyj metody Microsoft.AspNetCore.Mvc.ViewResult.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View();",
+              "protected": "T:System.Web.Mvc.ViewResult"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Controllers\\HomeController.cs",
+            "snippet": "return View();",
+            "protectedSnippet": "T:System.Web.Mvc.ViewResult",
+            "label": "T:System.Web.Mvc.ViewResult",
+            "properties": {
+              "CharCount": "519"
+            },
+            "line": 14,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d1dad3ec-6337-4749-8de1-b3418b0be553",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View();",
+              "protected": "M:System.Web.Mvc.Controller.View"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Controllers\\HomeController.cs",
+            "snippet": "return View();",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.View",
+            "label": "M:System.Web.Mvc.Controller.View",
+            "properties": {
+              "CharCount": "519"
+            },
+            "line": 14,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "2da5670c-2920-4453-9fb5-2da00c645297",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewBag.Message = \u0022Your application description page.\u0022;",
+              "protected": "P:System.Web.Mvc.ControllerBase.ViewBag"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Controllers\\HomeController.cs",
+            "snippet": "ViewBag.Message = \u0022Your application description page.\u0022;",
+            "protectedSnippet": "P:System.Web.Mvc.ControllerBase.ViewBag",
+            "label": "P:System.Web.Mvc.ControllerBase.ViewBag",
+            "properties": {
+              "CharCount": "519"
+            },
+            "line": 13,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "3ab664d3-3872-4781-9f27-6f14854bb69d",
+          "ruleId": "Api.0001",
+          "description": "Metoda System.Web.Mvc.ActionResult nie jest ju\u017C obs\u0142ugiwana. Zamiast tego u\u017Cyj metody Microsoft.AspNetCore.Mvc.ActionResult.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public ActionResult Index()",
+              "protected": "T:System.Web.Mvc.ActionResult"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Controllers\\HomeController.cs",
+            "snippet": "public ActionResult Index()",
+            "protectedSnippet": "T:System.Web.Mvc.ActionResult",
+            "label": "T:System.Web.Mvc.ActionResult",
+            "properties": {
+              "CharCount": "519"
+            },
+            "line": 6,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "f20187ad-0748-4275-a348-fea1c3ab65f2",
+          "ruleId": "Api.0001",
+          "description": "Metoda System.Web.Mvc.ViewResult nie jest ju\u017C obs\u0142ugiwana. Zamiast tego u\u017Cyj metody Microsoft.AspNetCore.Mvc.ViewResult.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View();",
+              "protected": "T:System.Web.Mvc.ViewResult"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Controllers\\HomeController.cs",
+            "snippet": "return View();",
+            "protectedSnippet": "T:System.Web.Mvc.ViewResult",
+            "label": "T:System.Web.Mvc.ViewResult",
+            "properties": {
+              "CharCount": "519"
+            },
+            "line": 8,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "42b16d03-fc07-4772-a1d8-ef3772916d90",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View();",
+              "protected": "M:System.Web.Mvc.Controller.View"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Controllers\\HomeController.cs",
+            "snippet": "return View();",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.View",
+            "label": "M:System.Web.Mvc.Controller.View",
+            "properties": {
+              "CharCount": "519"
+            },
+            "line": 8,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "44acb45b-7ca8-431a-b255-c3c1ac694398",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Controller",
+              "protected": "M:System.Web.Mvc.Controller.#ctor"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Controllers\\HomeController.cs",
+            "snippet": "Controller",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.#ctor",
+            "label": "M:System.Web.Mvc.Controller.#ctor",
+            "properties": {
+              "CharCount": "519"
+            },
+            "line": 4,
+            "column": 34
+          }
+        },
+        {
+          "incidentId": "56d2f3b7-a517-480e-aa36-e52d8f16d3dd",
+          "ruleId": "Api.0001",
+          "description": "Metoda System.Web.Mvc.Controller nie jest ju\u017C obs\u0142ugiwana. Zamiast tego u\u017Cyj metody Microsoft.AspNetCore.Mvc.Controller.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Controller",
+              "protected": "T:System.Web.Mvc.Controller"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Controllers\\HomeController.cs",
+            "snippet": "Controller",
+            "protectedSnippet": "T:System.Web.Mvc.Controller",
+            "label": "T:System.Web.Mvc.Controller",
+            "properties": {
+              "CharCount": "519"
+            },
+            "line": 4,
+            "column": 34
+          }
+        },
+        {
+          "incidentId": "39e13a55-6934-4cf2-81d8-330c99fc9f27",
+          "ruleId": "Api.0001",
+          "description": "Tworzenie pakiet\u00F3w skrypt\u00F3w i styl\u00F3w dzia\u0142a inaczej na platformie ASP.NET Core. Element BundleCollection powinien zosta\u0107 zast\u0105piony alternatywnymi technologiami tworzenia pakiet\u00F3w. Aby uzyska\u0107 wi\u0119cej szczeg\u00F3\u0142\u00F3w, zobacz https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public static void RegisterBundles(BundleCollection bundles)",
+              "protected": "T:System.Web.Optimization.BundleCollection"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "public static void RegisterBundles(BundleCollection bundles)",
+            "protectedSnippet": "T:System.Web.Optimization.BundleCollection",
+            "label": "T:System.Web.Optimization.BundleCollection",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "links": [
+              {
+                "title": "Dokumentacja interfejsu API",
+                "url": "https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification",
+                "isCustom": false
+              }
+            ],
+            "line": 7,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "79789102-0874-4e62-8353-f6c7955f8b3a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                \u0022~/Content/bootstrap.css\u0022,\r\n                \u0022~/Content/site.css\u0022));",
+              "protected": "T:System.Web.Optimization.StyleBundle"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                \u0022~/Content/bootstrap.css\u0022,\r\n                \u0022~/Content/site.css\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.StyleBundle",
+            "label": "T:System.Web.Optimization.StyleBundle",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 23,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "ab15251b-f82f-450d-af05-2726dac17d02",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                \u0022~/Content/bootstrap.css\u0022,\r\n                \u0022~/Content/site.css\u0022));",
+              "protected": "M:System.Web.Optimization.StyleBundle.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                \u0022~/Content/bootstrap.css\u0022,\r\n                \u0022~/Content/site.css\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.StyleBundle.#ctor(System.String)",
+            "label": "M:System.Web.Optimization.StyleBundle.#ctor(System.String)",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 23,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "4960b39b-721c-4918-afaf-7a462af4da8a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                \u0022~/Content/bootstrap.css\u0022,\r\n                \u0022~/Content/site.css\u0022));",
+              "protected": "T:System.Web.Optimization.Bundle"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                \u0022~/Content/bootstrap.css\u0022,\r\n                \u0022~/Content/site.css\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.Bundle",
+            "label": "T:System.Web.Optimization.Bundle",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 23,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "e9c9b52c-c105-42f5-863b-ce51845c5e31",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                \u0022~/Content/bootstrap.css\u0022,\r\n                \u0022~/Content/site.css\u0022));",
+              "protected": "M:System.Web.Optimization.Bundle.Include(System.String[])"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                \u0022~/Content/bootstrap.css\u0022,\r\n                \u0022~/Content/site.css\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.Bundle.Include(System.String[])",
+            "label": "M:System.Web.Optimization.Bundle.Include(System.String[])",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 23,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "4db8cab5-2539-481c-9802-5d39d0ce2caf",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                \u0022~/Content/bootstrap.css\u0022,\r\n                \u0022~/Content/site.css\u0022));",
+              "protected": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                \u0022~/Content/bootstrap.css\u0022,\r\n                \u0022~/Content/site.css\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "label": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 23,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "f6063c4c-3592-4138-8b12-0ea283a9e92b",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                \u0022~/Scripts/bootstrap.js\u0022));",
+              "protected": "T:System.Web.Optimization.ScriptBundle"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                \u0022~/Scripts/bootstrap.js\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.ScriptBundle",
+            "label": "T:System.Web.Optimization.ScriptBundle",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 20,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "47345b68-fdd5-4bce-8676-a4b77308547f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                \u0022~/Scripts/bootstrap.js\u0022));",
+              "protected": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                \u0022~/Scripts/bootstrap.js\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "label": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 20,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "364049e0-1f2d-481e-bb10-0fc6bdb7994c",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                \u0022~/Scripts/bootstrap.js\u0022));",
+              "protected": "T:System.Web.Optimization.Bundle"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                \u0022~/Scripts/bootstrap.js\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.Bundle",
+            "label": "T:System.Web.Optimization.Bundle",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 20,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "8c4ce65e-35df-4896-bd03-90b87e257f9d",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                \u0022~/Scripts/bootstrap.js\u0022));",
+              "protected": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                \u0022~/Scripts/bootstrap.js\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "label": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 20,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "a29b4e1b-2113-46a8-9836-b800351cdb4c",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                \u0022~/Scripts/bootstrap.js\u0022));",
+              "protected": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                \u0022~/Scripts/bootstrap.js\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "label": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 20,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "5b8e9653-514d-48ef-b096-0edb2ac1c15e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                \u0022~/Scripts/modernizr-*\u0022));",
+              "protected": "T:System.Web.Optimization.ScriptBundle"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                \u0022~/Scripts/modernizr-*\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.ScriptBundle",
+            "label": "T:System.Web.Optimization.ScriptBundle",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 17,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "71de4254-722b-4b07-9ae7-c1ee04af19ac",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                \u0022~/Scripts/modernizr-*\u0022));",
+              "protected": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                \u0022~/Scripts/modernizr-*\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "label": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 17,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "851b68e9-beae-4b3d-b3a7-418cf5d15475",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                \u0022~/Scripts/modernizr-*\u0022));",
+              "protected": "T:System.Web.Optimization.Bundle"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                \u0022~/Scripts/modernizr-*\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.Bundle",
+            "label": "T:System.Web.Optimization.Bundle",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 17,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "736257f7-7464-433e-be02-4394a4edb21a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                \u0022~/Scripts/modernizr-*\u0022));",
+              "protected": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                \u0022~/Scripts/modernizr-*\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "label": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 17,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "670fc9e7-80ca-40d8-84ef-8799a7f1c856",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                \u0022~/Scripts/modernizr-*\u0022));",
+              "protected": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                \u0022~/Scripts/modernizr-*\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "label": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 17,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "4d1da0aa-4356-40a8-8a6e-da6f224fedd9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                \u0022~/Scripts/jquery.validate*\u0022));",
+              "protected": "T:System.Web.Optimization.ScriptBundle"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                \u0022~/Scripts/jquery.validate*\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.ScriptBundle",
+            "label": "T:System.Web.Optimization.ScriptBundle",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 12,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "07674775-6c6a-4149-b7de-bba50593c361",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                \u0022~/Scripts/jquery.validate*\u0022));",
+              "protected": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                \u0022~/Scripts/jquery.validate*\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "label": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 12,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "7c9439c0-c9aa-46aa-b6ea-40eae2cf0e2b",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                \u0022~/Scripts/jquery.validate*\u0022));",
+              "protected": "T:System.Web.Optimization.Bundle"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                \u0022~/Scripts/jquery.validate*\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.Bundle",
+            "label": "T:System.Web.Optimization.Bundle",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 12,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "a59c2879-bed3-4181-b626-8c3435e53720",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                \u0022~/Scripts/jquery.validate*\u0022));",
+              "protected": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                \u0022~/Scripts/jquery.validate*\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "label": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 12,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "a559b942-5346-4086-b0ba-e28e872ef514",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                \u0022~/Scripts/jquery.validate*\u0022));",
+              "protected": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                \u0022~/Scripts/jquery.validate*\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "label": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 12,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "785a01cf-9bf8-48df-8259-9ededd109105",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                \u0022~/Scripts/jquery-{version}.js\u0022));",
+              "protected": "T:System.Web.Optimization.ScriptBundle"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                \u0022~/Scripts/jquery-{version}.js\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.ScriptBundle",
+            "label": "T:System.Web.Optimization.ScriptBundle",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "3dddaa38-7e25-4b02-b6ba-c02e03101382",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                \u0022~/Scripts/jquery-{version}.js\u0022));",
+              "protected": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                \u0022~/Scripts/jquery-{version}.js\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "label": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "45e5df6d-ee3b-4f2f-9f71-72f50790bd7d",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                \u0022~/Scripts/jquery-{version}.js\u0022));",
+              "protected": "T:System.Web.Optimization.Bundle"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                \u0022~/Scripts/jquery-{version}.js\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.Bundle",
+            "label": "T:System.Web.Optimization.Bundle",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "38bc43f9-85bd-4b50-a8fb-62d8f29e3d7f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                \u0022~/Scripts/jquery-{version}.js\u0022));",
+              "protected": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                \u0022~/Scripts/jquery-{version}.js\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "label": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "b8cd057a-2e4c-4386-8783-7965bab1d269",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                \u0022~/Scripts/jquery-{version}.js\u0022));",
+              "protected": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                \u0022~/Scripts/jquery-{version}.js\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "label": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "properties": {
+              "CharCount": "1168"
+            },
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "5882f651-104a-4800-ba7f-2ef93287e5f5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public static void RegisterRoutes(RouteCollection routes)",
+              "protected": "T:System.Web.Routing.RouteCollection"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\RouteConfig.cs",
+            "snippet": "public static void RegisterRoutes(RouteCollection routes)",
+            "protectedSnippet": "T:System.Web.Routing.RouteCollection",
+            "label": "T:System.Web.Routing.RouteCollection",
+            "properties": {
+              "CharCount": "516"
+            },
+            "line": 7,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "4c8b01f5-d09b-4191-8711-4ef7486d57c1",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "T:System.Web.Mvc.UrlParameter"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "T:System.Web.Mvc.UrlParameter",
+            "label": "T:System.Web.Mvc.UrlParameter",
+            "properties": {
+              "CharCount": "516"
+            },
+            "line": 11,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "fcb76247-5cf3-43f8-90e1-aec77b3efcd9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "T:System.Web.Mvc.UrlParameter"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "T:System.Web.Mvc.UrlParameter",
+            "label": "T:System.Web.Mvc.UrlParameter",
+            "properties": {
+              "CharCount": "516"
+            },
+            "line": 11,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "cd1925b6-f06c-40bd-b155-699522bfd2d2",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "F:System.Web.Mvc.UrlParameter.Optional"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "F:System.Web.Mvc.UrlParameter.Optional",
+            "label": "F:System.Web.Mvc.UrlParameter.Optional",
+            "properties": {
+              "CharCount": "516"
+            },
+            "line": 11,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d516fe0b-6ae6-4f94-8df4-76a2c584da60",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "T:System.Web.Mvc.UrlParameter"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "T:System.Web.Mvc.UrlParameter",
+            "label": "T:System.Web.Mvc.UrlParameter",
+            "properties": {
+              "CharCount": "516"
+            },
+            "line": 11,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d4a97e80-e15d-44b8-aa05-0ce2c2c732ee",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "T:System.Web.Mvc.RouteCollectionExtensions"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "T:System.Web.Mvc.RouteCollectionExtensions",
+            "label": "T:System.Web.Mvc.RouteCollectionExtensions",
+            "properties": {
+              "CharCount": "516"
+            },
+            "line": 11,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "72a8acd4-5475-4109-b37c-65c8bd0edce5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "T:System.Web.Routing.Route"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "T:System.Web.Routing.Route",
+            "label": "T:System.Web.Routing.Route",
+            "properties": {
+              "CharCount": "516"
+            },
+            "line": 11,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "f8ae1e61-b7e5-4498-8531-320198c59bd6",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "M:System.Web.Mvc.RouteCollectionExtensions.MapRoute(System.Web.Routing.RouteCollection,System.String,System.String,System.Object)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "M:System.Web.Mvc.RouteCollectionExtensions.MapRoute(System.Web.Routing.RouteCollection,System.String,System.String,System.Object)",
+            "label": "M:System.Web.Mvc.RouteCollectionExtensions.MapRoute(System.Web.Routing.RouteCollection,System.String,System.String,System.Object)",
+            "properties": {
+              "CharCount": "516"
+            },
+            "line": 11,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "c9e5e59f-6950-43ae-abae-2cd622e18333",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.IgnoreRoute(\u0022{resource}.axd/{*pathInfo}\u0022);",
+              "protected": "T:System.Web.Mvc.RouteCollectionExtensions"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.IgnoreRoute(\u0022{resource}.axd/{*pathInfo}\u0022);",
+            "protectedSnippet": "T:System.Web.Mvc.RouteCollectionExtensions",
+            "label": "T:System.Web.Mvc.RouteCollectionExtensions",
+            "properties": {
+              "CharCount": "516"
+            },
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "17cc83ea-4d9c-481b-b673-86b6317c2536",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.IgnoreRoute(\u0022{resource}.axd/{*pathInfo}\u0022);",
+              "protected": "M:System.Web.Mvc.RouteCollectionExtensions.IgnoreRoute(System.Web.Routing.RouteCollection,System.String)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.IgnoreRoute(\u0022{resource}.axd/{*pathInfo}\u0022);",
+            "protectedSnippet": "M:System.Web.Mvc.RouteCollectionExtensions.IgnoreRoute(System.Web.Routing.RouteCollection,System.String)",
+            "label": "M:System.Web.Mvc.RouteCollectionExtensions.IgnoreRoute(System.Web.Routing.RouteCollection,System.String)",
+            "properties": {
+              "CharCount": "516"
+            },
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "7a990c34-3217-482e-ad73-d2030feeb12e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "BundleConfig.RegisterBundles(BundleTable.Bundles);",
+              "protected": "T:System.Web.Optimization.BundleTable"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs",
+            "snippet": "BundleConfig.RegisterBundles(BundleTable.Bundles);",
+            "protectedSnippet": "T:System.Web.Optimization.BundleTable",
+            "label": "T:System.Web.Optimization.BundleTable",
+            "properties": {
+              "CharCount": "505"
+            },
+            "line": 13,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d1a4df75-315c-4a1c-8857-f24b3db0fec2",
+          "ruleId": "Api.0001",
+          "description": "Tworzenie pakiet\u00F3w skrypt\u00F3w i styl\u00F3w dzia\u0142a inaczej na platformie ASP.NET Core. Element BundleCollection powinien zosta\u0107 zast\u0105piony alternatywnymi technologiami tworzenia pakiet\u00F3w. Aby uzyska\u0107 wi\u0119cej szczeg\u00F3\u0142\u00F3w, zobacz https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "BundleConfig.RegisterBundles(BundleTable.Bundles);",
+              "protected": "T:System.Web.Optimization.BundleCollection"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs",
+            "snippet": "BundleConfig.RegisterBundles(BundleTable.Bundles);",
+            "protectedSnippet": "T:System.Web.Optimization.BundleCollection",
+            "label": "T:System.Web.Optimization.BundleCollection",
+            "properties": {
+              "CharCount": "505"
+            },
+            "links": [
+              {
+                "title": "Dokumentacja interfejsu API",
+                "url": "https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification",
+                "isCustom": false
+              }
+            ],
+            "line": 13,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "fba16c86-6bd6-42e4-91e1-ca85f85db264",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "BundleConfig.RegisterBundles(BundleTable.Bundles);",
+              "protected": "P:System.Web.Optimization.BundleTable.Bundles"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs",
+            "snippet": "BundleConfig.RegisterBundles(BundleTable.Bundles);",
+            "protectedSnippet": "P:System.Web.Optimization.BundleTable.Bundles",
+            "label": "P:System.Web.Optimization.BundleTable.Bundles",
+            "properties": {
+              "CharCount": "505"
+            },
+            "line": 13,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "81478526-3234-4b5c-8cbb-149eea560828",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+              "protected": "T:System.Web.Routing.RouteTable"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs",
+            "snippet": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+            "protectedSnippet": "T:System.Web.Routing.RouteTable",
+            "label": "T:System.Web.Routing.RouteTable",
+            "properties": {
+              "CharCount": "505"
+            },
+            "line": 12,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "40fc4c47-f183-4794-9789-841823f1bb24",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+              "protected": "T:System.Web.Routing.RouteCollection"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs",
+            "snippet": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+            "protectedSnippet": "T:System.Web.Routing.RouteCollection",
+            "label": "T:System.Web.Routing.RouteCollection",
+            "properties": {
+              "CharCount": "505"
+            },
+            "line": 12,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d3ede901-2d2c-4c16-a279-61a1fff34fbd",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+              "protected": "P:System.Web.Routing.RouteTable.Routes"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs",
+            "snippet": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+            "protectedSnippet": "P:System.Web.Routing.RouteTable.Routes",
+            "label": "P:System.Web.Routing.RouteTable.Routes",
+            "properties": {
+              "CharCount": "505"
+            },
+            "line": 12,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "1bfdb409-1d34-4f2d-a535-d82ec51392f6",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+              "protected": "T:System.Web.Mvc.GlobalFilters"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs",
+            "snippet": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+            "protectedSnippet": "T:System.Web.Mvc.GlobalFilters",
+            "label": "T:System.Web.Mvc.GlobalFilters",
+            "properties": {
+              "CharCount": "505"
+            },
+            "line": 11,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "54b380dc-5875-4e7d-8117-35a0eb3c1d9c",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+              "protected": "T:System.Web.Mvc.GlobalFilterCollection"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs",
+            "snippet": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+            "protectedSnippet": "T:System.Web.Mvc.GlobalFilterCollection",
+            "label": "T:System.Web.Mvc.GlobalFilterCollection",
+            "properties": {
+              "CharCount": "505"
+            },
+            "line": 11,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "aff37242-8132-49ff-9c99-e0ece84bc231",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+              "protected": "P:System.Web.Mvc.GlobalFilters.Filters"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs",
+            "snippet": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+            "protectedSnippet": "P:System.Web.Mvc.GlobalFilters.Filters",
+            "label": "P:System.Web.Mvc.GlobalFilters.Filters",
+            "properties": {
+              "CharCount": "505"
+            },
+            "line": 11,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "7ce658e2-2cac-4cc5-b0f4-a795d78d4f7c",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "AreaRegistration.RegisterAllAreas();",
+              "protected": "T:System.Web.Mvc.AreaRegistration"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs",
+            "snippet": "AreaRegistration.RegisterAllAreas();",
+            "protectedSnippet": "T:System.Web.Mvc.AreaRegistration",
+            "label": "T:System.Web.Mvc.AreaRegistration",
+            "properties": {
+              "CharCount": "505"
+            },
+            "line": 10,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "a3cef179-d95b-4649-9699-d0d66e976b08",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "AreaRegistration.RegisterAllAreas();",
+              "protected": "M:System.Web.Mvc.AreaRegistration.RegisterAllAreas"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs",
+            "snippet": "AreaRegistration.RegisterAllAreas();",
+            "protectedSnippet": "M:System.Web.Mvc.AreaRegistration.RegisterAllAreas",
+            "label": "M:System.Web.Mvc.AreaRegistration.RegisterAllAreas",
+            "properties": {
+              "CharCount": "505"
+            },
+            "line": 10,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "e124f3e7-e572-4373-b980-4da3306b5570",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "HttpApplication",
+              "protected": "M:System.Web.HttpApplication.#ctor"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs",
+            "snippet": "HttpApplication",
+            "protectedSnippet": "M:System.Web.HttpApplication.#ctor",
+            "label": "M:System.Web.HttpApplication.#ctor",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0",
+              "CharCount": "505"
+            },
+            "line": 6,
+            "column": 45
+          }
+        },
+        {
+          "incidentId": "2e2ee629-30d5-49ee-a305-b48fc0d7d525",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "HttpApplication",
+              "protected": "T:System.Web.HttpApplication"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Global.asax.cs",
+            "snippet": "HttpApplication",
+            "protectedSnippet": "T:System.Web.HttpApplication",
+            "label": "T:System.Web.HttpApplication",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0",
+              "CharCount": "505"
+            },
+            "line": 6,
+            "column": 45
+          }
+        },
+        {
+          "incidentId": "01eb2b08-d41d-4248-a177-6dd526d180a9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public static void RegisterGlobalFilters(GlobalFilterCollection filters)",
+              "protected": "T:System.Web.Mvc.GlobalFilterCollection"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\FilterConfig.cs",
+            "snippet": "public static void RegisterGlobalFilters(GlobalFilterCollection filters)",
+            "protectedSnippet": "T:System.Web.Mvc.GlobalFilterCollection",
+            "label": "T:System.Web.Mvc.GlobalFilterCollection",
+            "properties": {
+              "CharCount": "261"
+            },
+            "line": 6,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "6d7f03d0-d856-4e40-9f5b-13980db1732b",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "filters.Add(new HandleErrorAttribute());",
+              "protected": "T:System.Web.Mvc.HandleErrorAttribute"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\FilterConfig.cs",
+            "snippet": "filters.Add(new HandleErrorAttribute());",
+            "protectedSnippet": "T:System.Web.Mvc.HandleErrorAttribute",
+            "label": "T:System.Web.Mvc.HandleErrorAttribute",
+            "properties": {
+              "CharCount": "261"
+            },
+            "line": 8,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "b2a6f0d4-26f3-47d3-bf7a-0f66dbf2282b",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "filters.Add(new HandleErrorAttribute());",
+              "protected": "M:System.Web.Mvc.HandleErrorAttribute.#ctor"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\FilterConfig.cs",
+            "snippet": "filters.Add(new HandleErrorAttribute());",
+            "protectedSnippet": "M:System.Web.Mvc.HandleErrorAttribute.#ctor",
+            "label": "M:System.Web.Mvc.HandleErrorAttribute.#ctor",
+            "properties": {
+              "CharCount": "261"
+            },
+            "line": 8,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "15eb7604-7617-4659-8dab-c07b65dd8471",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "filters.Add(new HandleErrorAttribute());",
+              "protected": "M:System.Web.Mvc.GlobalFilterCollection.Add(System.Object)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\App_Start\\FilterConfig.cs",
+            "snippet": "filters.Add(new HandleErrorAttribute());",
+            "protectedSnippet": "M:System.Web.Mvc.GlobalFilterCollection.Add(System.Object)",
+            "label": "M:System.Web.Mvc.GlobalFilterCollection.Add(System.Object)",
+            "properties": {
+              "CharCount": "261"
+            },
+            "line": 8,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "503c8997-6dea-4edc-bef8-1fe9e89121fa",
+          "ruleId": "Binding.0005",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Manual redirects exist but none covers Microsoft.CodeDom.Providers.DotNetCompilerPlatform (referenced v2.0.0.0, package v2.0.0)",
+              "protected": "Manual redirects exist but none covers Microsoft.CodeDom.Providers.DotNetCompilerPlatform (referenced v2.0.0.0, package v2.0.0)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Web.config",
+            "snippet": "Manual redirects exist but none covers Microsoft.CodeDom.Providers.DotNetCompilerPlatform (referenced v2.0.0.0, package v2.0.0)",
+            "protectedSnippet": "Manual redirects exist but none covers Microsoft.CodeDom.Providers.DotNetCompilerPlatform (referenced v2.0.0.0, package v2.0.0)",
+            "properties": {
+              "AssemblyName": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform",
+              "AssemblyCurrentVersion": "2.0.0.0",
+              "AssemblyNewVersion": "2.0.0"
+            }
+          }
+        },
+        {
+          "incidentId": "f47a2783-a13b-4a5c-be7a-59f3cd5fce7d",
+          "ruleId": "Binding.0006",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Manual redirect for Newtonsoft.Json targets 11.0.0.0 but auto-generation would target 11.0.1 (MSB3836 conflict)",
+              "protected": "Manual redirect for Newtonsoft.Json targets 11.0.0.0 but auto-generation would target 11.0.1 (MSB3836 conflict)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Web.config",
+            "snippet": "Manual redirect for Newtonsoft.Json targets 11.0.0.0 but auto-generation would target 11.0.1 (MSB3836 conflict)",
+            "protectedSnippet": "Manual redirect for Newtonsoft.Json targets 11.0.0.0 but auto-generation would target 11.0.1 (MSB3836 conflict)",
+            "properties": {
+              "AssemblyName": "Newtonsoft.Json",
+              "AssemblyCurrentVersion": "11.0.0.0",
+              "AssemblyNewVersion": "11.0.1"
+            }
+          }
+        },
+        {
+          "incidentId": "c4f08c45-580a-4e8b-9cbe-386bb4e247cb",
+          "ruleId": "Binding.0006",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Manual redirect for WebGrease targets 1.6.5135.21930 but auto-generation would target 1.6.0 (MSB3836 conflict)",
+              "protected": "Manual redirect for WebGrease targets 1.6.5135.21930 but auto-generation would target 1.6.0 (MSB3836 conflict)"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Web.config",
+            "snippet": "Manual redirect for WebGrease targets 1.6.5135.21930 but auto-generation would target 1.6.0 (MSB3836 conflict)",
+            "protectedSnippet": "Manual redirect for WebGrease targets 1.6.5135.21930 but auto-generation would target 1.6.0 (MSB3836 conflict)",
+            "properties": {
+              "AssemblyName": "WebGrease",
+              "AssemblyCurrentVersion": "1.6.5135.21930",
+              "AssemblyNewVersion": "1.6.0"
+            }
+          }
+        },
+        {
+          "incidentId": "a67914ad-ac02-4dcf-bab0-7d643d3abbbd",
+          "ruleId": "Binding.0007",
+          "projectPath": "PocWebApplication\\PocWebApplication.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Binding redirect for Newtonsoft.Json targets 11.0.0.0 but package provides 11.0.1",
+              "protected": "Binding redirect for Newtonsoft.Json targets 11.0.0.0 but package provides 11.0.1"
+            },
+            "kind": "File",
+            "path": "PocWebApplication\\Web.config",
+            "snippet": "Binding redirect for Newtonsoft.Json targets 11.0.0.0 but package provides 11.0.1",
+            "protectedSnippet": "Binding redirect for Newtonsoft.Json targets 11.0.0.0 but package provides 11.0.1",
+            "properties": {
+              "AssemblyName": "Newtonsoft.Json",
+              "AssemblyCurrentVersion": "11.0.0.0",
+              "AssemblyNewVersion": "11.0.1"
+            }
+          }
+        }
+      ],
+      "features": [
+        {
+          "featureId": "SystemWeb",
+          "incidents": [
+            "15eb7604-7617-4659-8dab-c07b65dd8471",
+            "b2a6f0d4-26f3-47d3-bf7a-0f66dbf2282b",
+            "6d7f03d0-d856-4e40-9f5b-13980db1732b",
+            "01eb2b08-d41d-4248-a177-6dd526d180a9",
+            "2e2ee629-30d5-49ee-a305-b48fc0d7d525",
+            "e124f3e7-e572-4373-b980-4da3306b5570",
+            "a3cef179-d95b-4649-9699-d0d66e976b08",
+            "7ce658e2-2cac-4cc5-b0f4-a795d78d4f7c",
+            "aff37242-8132-49ff-9c99-e0ece84bc231",
+            "54b380dc-5875-4e7d-8117-35a0eb3c1d9c",
+            "1bfdb409-1d34-4f2d-a535-d82ec51392f6",
+            "d3ede901-2d2c-4c16-a279-61a1fff34fbd",
+            "40fc4c47-f183-4794-9789-841823f1bb24",
+            "81478526-3234-4b5c-8cbb-149eea560828",
+            "fba16c86-6bd6-42e4-91e1-ca85f85db264",
+            "d1a4df75-315c-4a1c-8857-f24b3db0fec2",
+            "7a990c34-3217-482e-ad73-d2030feeb12e",
+            "17cc83ea-4d9c-481b-b673-86b6317c2536",
+            "c9e5e59f-6950-43ae-abae-2cd622e18333",
+            "f8ae1e61-b7e5-4498-8531-320198c59bd6",
+            "72a8acd4-5475-4109-b37c-65c8bd0edce5",
+            "d4a97e80-e15d-44b8-aa05-0ce2c2c732ee",
+            "d516fe0b-6ae6-4f94-8df4-76a2c584da60",
+            "cd1925b6-f06c-40bd-b155-699522bfd2d2",
+            "fcb76247-5cf3-43f8-90e1-aec77b3efcd9",
+            "4c8b01f5-d09b-4191-8711-4ef7486d57c1",
+            "5882f651-104a-4800-ba7f-2ef93287e5f5",
+            "b8cd057a-2e4c-4386-8783-7965bab1d269",
+            "38bc43f9-85bd-4b50-a8fb-62d8f29e3d7f",
+            "45e5df6d-ee3b-4f2f-9f71-72f50790bd7d",
+            "3dddaa38-7e25-4b02-b6ba-c02e03101382",
+            "785a01cf-9bf8-48df-8259-9ededd109105",
+            "a559b942-5346-4086-b0ba-e28e872ef514",
+            "a59c2879-bed3-4181-b626-8c3435e53720",
+            "7c9439c0-c9aa-46aa-b6ea-40eae2cf0e2b",
+            "07674775-6c6a-4149-b7de-bba50593c361",
+            "4d1da0aa-4356-40a8-8a6e-da6f224fedd9",
+            "670fc9e7-80ca-40d8-84ef-8799a7f1c856",
+            "736257f7-7464-433e-be02-4394a4edb21a",
+            "851b68e9-beae-4b3d-b3a7-418cf5d15475",
+            "71de4254-722b-4b07-9ae7-c1ee04af19ac",
+            "5b8e9653-514d-48ef-b096-0edb2ac1c15e",
+            "a29b4e1b-2113-46a8-9836-b800351cdb4c",
+            "8c4ce65e-35df-4896-bd03-90b87e257f9d",
+            "364049e0-1f2d-481e-bb10-0fc6bdb7994c",
+            "47345b68-fdd5-4bce-8676-a4b77308547f",
+            "f6063c4c-3592-4138-8b12-0ea283a9e92b",
+            "4db8cab5-2539-481c-9802-5d39d0ce2caf",
+            "e9c9b52c-c105-42f5-863b-ce51845c5e31",
+            "4960b39b-721c-4918-afaf-7a462af4da8a",
+            "ab15251b-f82f-450d-af05-2726dac17d02",
+            "79789102-0874-4e62-8353-f6c7955f8b3a",
+            "39e13a55-6934-4cf2-81d8-330c99fc9f27",
+            "56d2f3b7-a517-480e-aa36-e52d8f16d3dd",
+            "44acb45b-7ca8-431a-b255-c3c1ac694398",
+            "42b16d03-fc07-4772-a1d8-ef3772916d90",
+            "f20187ad-0748-4275-a348-fea1c3ab65f2",
+            "3ab664d3-3872-4781-9f27-6f14854bb69d",
+            "2da5670c-2920-4453-9fb5-2da00c645297",
+            "d1dad3ec-6337-4749-8de1-b3418b0be553",
+            "244b99d9-228e-4d87-9be3-02f2da9312f6",
+            "13d59227-aef0-49e0-9d46-5a366aaf264c",
+            "7a950bc0-66d9-44d2-98b8-7a82ffedfc09",
+            "0a600d9d-a166-4380-95e3-3a2fc1ae85d0",
+            "4a10604c-dba0-4eb3-8ae5-348307156df4",
+            "b254d136-adc8-489f-a13a-75cf5561c46c"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "NuGet.0002": {
+      "id": "NuGet.0002",
+      "isFeature": false,
+      "description": "Uaktualnienie pakietu NuGet jest rekomendowane dla wybranej platformy docelowej.\n\nRekomendowane jest, aby standardowe pakiety .NET mia\u0142y wersje zgodne z wersj\u0105 platformy .NET przeznaczon\u0105 dla projektu.\n\nWiadomo r\u00F3wnie\u017C, \u017Ce niekt\u00F3re inne pakiety dzia\u0142aj\u0105 lepiej w przypadku wybranych platform docelowych.",
+      "label": "Rekomendowane jest uaktualnienie pakietu NuGet",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262530",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0003": {
+      "id": "NuGet.0003",
+      "isFeature": false,
+      "description": "Funkcja pakietu NuGet jest do\u0142\u0105czona do dokumentacji struktury.\n\nNale\u017Cy usun\u0105\u0107 pakiet.",
+      "label": "Funkcja pakietu NuGet jest do\u0142\u0105czona do dokumentacji struktury",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262609",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0001": {
+      "id": "NuGet.0001",
+      "isFeature": false,
+      "description": "Pakiet NuGet jest niezgodny z wybran\u0105 struktur\u0105 docelow\u0105.\n\nPakiet musi zosta\u0107 uaktualniony do wersji obs\u0142uguj\u0105cej wybran\u0105 struktur\u0119 docelow\u0105 projektu. Je\u015Bli nie ma nowych wersji pakiet\u00F3w obs\u0142uguj\u0105cych now\u0105 struktur\u0119 docelow\u0105, nale\u017Cy u\u017Cy\u0107 innego pakietu i uaktualni\u0107 ca\u0142y kod do nowego interfejsu API.",
+      "label": "Pakiet NuGet jest niezgodny",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262529",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0004": {
+      "id": "NuGet.0004",
+      "isFeature": false,
+      "description": "Pakiet NuGet zawiera luki w zabezpieczeniach.\n\nPakiet musi zosta\u0107 uaktualniony do nowszej wersji, kt\u00F3ra usuwa znane luki w zabezpieczeniach.",
+      "label": "Pakiet NuGet zawiera luk\u0119 w zabezpieczeniach",
+      "severity": "Optional",
+      "effort": 1
+    },
+    "NuGet.0005": {
+      "id": "NuGet.0005",
+      "isFeature": false,
+      "description": "Pakiet NuGet jest przestarza\u0142y.\n\nPrzejd\u017A do jego dokumentacji i sprawd\u017A czy istniej\u0105 wskaz\u00F3wki dotycz\u0105ce zamiany funkcji dostarczanej przez ten pakiet.",
+      "label": "Pakiet NuGet jest przestarza\u0142y",
+      "severity": "Optional",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262531",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0001": {
+      "id": "Project.0001",
+      "isFeature": false,
+      "description": "Project file needs to be converted to SDK-style. Modern .NET framework projects require a change in the project file format and use SDK corresponding to project flavor and functionality.",
+      "label": "Project file needs to be converted to SDK-style",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Project\u0027s target framework(s) needs to be changed to the new target framework that you selected for this upgrade.\n\nDuring upgrade target framework will be adjusted to corresponding platform when applicable. In some cases project would result in multiple target frameworks after the upgrade if it was using features that now have their own platforms in modern .NET frameworks (windows, iOS, Android etc).",
+      "label": "Project\u0027s target framework(s) needs to be changed",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.0001": {
+      "id": "Feature.0001",
+      "isFeature": true,
+      "description": "Grupowanie i minifikacja System.Web.Optimization nie s\u0105 obs\u0142ugiwane na platformie .NET Core i nale\u017Cy je zast\u0105pi\u0107 rzeczywistymi tagami HTML wskazuj\u0105cymi na pliki zawarto\u015Bci.",
+      "label": "Grupowanie i minifikacja System.Web.Optimization nie s\u0105 obs\u0142ugiwane na platformie .NET Core i nale\u017Cy je zast\u0105pi\u0107 rzeczywistymi tagami HTML wskazuj\u0105cymi na pliki zawarto\u015Bci",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.1000": {
+      "id": "Feature.1000",
+      "isFeature": true,
+      "description": "Konwersja kodu inicjalizacji aplikacji z Global.asax.cs na platform\u0119 .NET Core i oczyszczanie Global.asax.cs.",
+      "label": "Konwertuj kod inicjalizacji aplikacji z Global.asax.cs na .NET Core i oczy\u015B\u0107 Global.asax.cs",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.0003": {
+      "id": "Feature.0003",
+      "isFeature": true,
+      "description": "Kolekcja GlobalFilterCollection nie jest obs\u0142ugiwana na platformie .NET Core i nale\u017Cy j\u0105 przekonwertowa\u0107 na odpowiednie rejestracje oprogramowania po\u015Brednicz\u0105cego w obiekcie aplikacji.",
+      "label": "Kolekcja GlobalFilterCollection nie jest obs\u0142ugiwana na platformie .NET Core i nale\u017Cy j\u0105 przekonwertowa\u0107 na odpowiednie rejestracje oprogramowania po\u015Brednicz\u0105cego w obiekcie aplikacji",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.0002": {
+      "id": "Feature.0002",
+      "isFeature": true,
+      "description": "Rejestracja tras za po\u015Brednictwem RouteCollection nie jest obs\u0142ugiwana na platformie .NET Core i nale\u017Cy j\u0105 przekonwertowa\u0107 na mapowania tras w obiekcie aplikacji.",
+      "label": "Rejestracja tras za po\u015Brednictwem kolekcji RouteCollection nie jest obs\u0142ugiwana w programie .NET Core i musi zosta\u0107 przekonwertowana na mapowania tras w obiekcie aplikacji",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0001": {
+      "id": "Api.0001",
+      "isFeature": false,
+      "description": "Interfejs API jest niezgodny binarnie z wybran\u0105 wersj\u0105 platformy .NET: ma to wp\u0142yw na istniej\u0105ce pliki binarne, cz\u0119sto wymagaj\u0105c ponownej kompilacji, poniewa\u017C interfejs API uleg\u0142 zmianie w spos\u00F3b uniemo\u017Cliwiaj\u0105cy \u0142adowanie lub wykonywanie starszych plik\u00F3w binarnych.",
+      "label": "Plik binarny jest niezgodny dla wybranej wersji platformy .NET",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Zmiany powoduj\u0105ce niezgodno\u015B\u0107 na platformie .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "Interfejs API jest niezgodny ze \u017Ar\u00F3d\u0142em dla wybranej wersji platformy .NET: wymaga zmian w kodzie, aby kompilacja przebieg\u0142a pomy\u015Blnie w przypadku nowej wersji, np. usuni\u0119cia przestarza\u0142ych interfejs\u00F3w API lub zmiany sygnatur metod.",
+      "label": "\u0179r\u00F3d\u0142o jest niezgodne dla wybranej wersji platformy .NET",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Zmiany powoduj\u0105ce niezgodno\u015B\u0107 na platformie .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "SystemWeb": {
+      "id": "SystemWeb",
+      "isFeature": false,
+      "description": "Legacy ASP.NET Framework APIs for web applications (System.Web.*) that don\u0027t exist in ASP.NET Core due to architectural differences. ASP.NET Core represents a complete redesign of the web framework. Migrate to ASP.NET Core equivalents or consider System.Web.Adapters package for compatibility.",
+      "label": "ASP.NET Framework (System.Web)",
+      "severity": "Mandatory",
+      "effort": 4,
+      "links": [
+        {
+          "title": "Migrate from ASP.NET to ASP.NET Core",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341905",
+          "isCustom": false
+        }
+      ]
+    },
+    "Binding.0005": {
+      "id": "Binding.0005",
+      "isFeature": false,
+      "description": "Manual binding redirects exist but are missing a redirect for a referenced assembly with a version mismatch. This can cause MissingMethodException or FileLoadException when the missing redirect allows the app to start but fails when a specific code path is hit.",
+      "label": "Missing binding redirect for referenced assembly",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Assembly binding redirection",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262689",
+          "isCustom": false
+        }
+      ]
+    },
+    "Binding.0006": {
+      "id": "Binding.0006",
+      "isFeature": false,
+      "description": "An explicit binding redirect targets a different version than what auto-generation would produce. MSBuild will throw MSB3836 conflict error because it cannot determine which redirect wins.",
+      "label": "Manual redirect conflicts with auto-generated version",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Assembly binding redirection",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262689",
+          "isCustom": false
+        }
+      ]
+    },
+    "Binding.0007": {
+      "id": "Binding.0007",
+      "isFeature": false,
+      "description": "A binding redirect\u0027s newVersion is lower than the version provided by the NuGet package. This forced downgrade usually causes a load failure at runtime because the expected assembly version is not available.",
+      "label": "Binding redirect forces version downgrade",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Assembly binding redirection",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262689",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}
