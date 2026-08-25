@@ -13,6 +13,8 @@
         <RootNamespace>PocWebApplication</RootNamespace>
         <AssemblyName>PocWebApplication</AssemblyName>
         <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+        <!-- Add TargetFrameworks to assist NuGet/MSBuild in mixed environments -->
+        <TargetFrameworks>net48</TargetFrameworks>
         <MvcBuildViews>false</MvcBuildViews>
         <UseIISExpress>true</UseIISExpress>
         <Use64BitIISExpress/>
