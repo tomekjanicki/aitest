@@ -1,24 +1,23 @@
-using System.Web.Mvc;
+using Microsoft.AspNetCore.Mvc;
 
-namespace PocWebApplication.Controllers
+namespace PocWebApplication.Controllers;
+
+public class HomeController : Controller
 {
-    public class HomeController : Controller
+    public IActionResult Index()
     {
-        public ActionResult Index()
-        {
-            return View();
-        }
+        return View();
+    }
 
-        public ActionResult About()
-        {
-            ViewBag.Message = "Your application description page.";
-            return View();
-        }
+    public IActionResult About()
+    {
+        ViewBag.Message = "Your application description page.";
+        return View();
+    }
 
-        public ActionResult Contact()
-        {
-            ViewBag.Message = "Your contact page.";
-            return View();
-        }
+    public IActionResult Contact()
+    {
+        ViewBag.Message = "Your contact page.";
+        return View();
     }
 }

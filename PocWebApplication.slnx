@@ -1,4 +1,3 @@
 <Solution>
-  <Project Path="PocWebApplication.Core/PocWebApplication.Core.csproj" />
-  <Project Path="PocWebApplication/PocWebApplication.csproj" Id="c733a1e5-fadf-4bce-876e-7fc9dec23340" />
+  <Project Path="PocWebApplication/PocWebApplication.csproj" />
 </Solution>

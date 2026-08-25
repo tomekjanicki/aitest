@@ -1,4 +1,4 @@
-namespace PocWebApplication.Core.Models;
+namespace PocWebApplication.Models;
 
 public class ErrorViewModel
 {
